@@ -1,0 +1,12 @@
+{
+  "note": "Thêm 200 ảnh synthetic để kiểm tra khả năng bổ sung sự đa dạng cho tập ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

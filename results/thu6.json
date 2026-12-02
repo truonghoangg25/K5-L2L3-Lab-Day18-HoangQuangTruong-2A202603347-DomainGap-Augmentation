@@ -1,0 +1,83 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Chọn synthetic ban ngày để kiểm tra ảnh hưởng của chênh lệch điều kiện chiếu sáng.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 59,
+  "labels": "850ea0db6369",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 10,
+        "fp": 3,
+        "ap50": 54.1,
+        "recall": 30.3,
+        "precision": 76.9
+      },
+      "car": {
+        "support": 112,
+        "tp": 64,
+        "fp": 16,
+        "ap50": 66.6,
+        "recall": 57.1,
+        "precision": 80.0
+      },
+      "all": {
+        "support": 145,
+        "tp": 74,
+        "fp": 19,
+        "ap50": 60.3,
+        "recall": 51.0,
+        "precision": 79.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 20,
+        "fp": 0,
+        "ap50": 98.8,
+        "recall": 90.9,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 2,
+        "ap50": 99.2,
+        "recall": 93.8,
+        "precision": 95.7
+      }
+    }
+  }
+}

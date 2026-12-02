@@ -1,0 +1,15 @@
+{
+  "note": "Tăng số lần lấy mẫu ảnh thật từ một lên hai để giảm ảnh hưởng của miền synthetic.",
+  "real": 2,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Bổ sung Mosaic để kiểm tra khả năng nhận diện vật thể ở nhiều kích thước và bối cảnh.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

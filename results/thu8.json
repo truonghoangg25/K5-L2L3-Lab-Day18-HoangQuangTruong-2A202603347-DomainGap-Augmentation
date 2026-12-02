@@ -1,0 +1,85 @@
+{
+  "name": "thu8",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm biến đổi HSV để mô hình thích nghi tốt hơn với màu sắc và ánh sáng khác nhau.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 60,
+  "labels": "850ea0db6369",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 16,
+        "fp": 6,
+        "ap50": 67.7,
+        "recall": 48.5,
+        "precision": 72.7
+      },
+      "car": {
+        "support": 112,
+        "tp": 65,
+        "fp": 17,
+        "ap50": 67.7,
+        "recall": 58.0,
+        "precision": 79.3
+      },
+      "all": {
+        "support": 145,
+        "tp": 81,
+        "fp": 23,
+        "ap50": 67.7,
+        "recall": 55.9,
+        "precision": 77.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}
